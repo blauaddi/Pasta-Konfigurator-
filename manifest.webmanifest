@@ -1,20 +1,32 @@
 {
-  "name": "Speedi Pasta Konfigurator v7+HG",
+  "id": "/Speedi-Pasta-Konfigurator-/",
+  "name": "Speedi Pasta Konfigurator",
   "short_name": "Speedi Pasta",
-  "start_url": "./",
+  "description": "Pasta- und Saucen-Konfigurator mit Wasser- und KH-Berechnung (inkl. Protein & Gemüse), offlinefähig.",
+  "lang": "de-DE",
+  "start_url": "/Speedi-Pasta-Konfigurator-/",
+  "scope": "/Speedi-Pasta-Konfigurator-/",
   "display": "standalone",
-  "background_color": "#0ea5e9",
-  "theme_color": "#0ea5e9",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0f766e",
   "icons": [
     {
-      "src": "icons/icon-192.png",
+      "src": "icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "icons/icon-512.png",
+      "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
-  ]
+  ],
+  "categories": [
+    "food",
+    "health",
+    "tools"
+  ],
+  "prefer_related_applications": false
 }
